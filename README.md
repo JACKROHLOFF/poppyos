@@ -1,16 +1,37 @@
-# PoppyOS Desktop
+<p align="center"><img src="docs/images/poppy.webp" width="94" alt="California poppy"></p>
+<h1 align="center">PoppyOS Desktop</h1>
+<p align="center">A Linux desktop inspired by the wildflowers of California.<br>Built with Hyprland, GTK 4 and NixOS on Aurora.</p>
 
-A desktop for Hyprland on NixOS. The same preferences drive the GTK interface, window controls and generated desktop configuration. The notch doubles as a place to see a timer, media playback or a change in power status.
+![PoppyOS Appearance settings over a close-up of orange California poppy petals](docs/images/appearance.webp)
 
-**Source preview** · This snapshot is for reading, testing and adapting individual components. It does not install a complete desktop or operating system.
+The California poppy is the first thing you see on the desktop. Look closer and you’ll find it tucked inside the Settings gear and marking the day on the Calendar. A lupine grows up the edge of Notes. Baby blue eyes open across the Files folder.
 
-## Desktop previews
+**[Explore the source](#explore-the-desktop) · [Run the checks](#try-the-logic-locally) · [Aurora and credits](#origins-and-acknowledgments)**
 
-These illustrations use the project's theme colors and control layouts, with original wallpaper and sample data. They are design renders, not screenshots of a running session.
+This is a **source preview** of the desktop. The two desktop views are illustrations using PoppyOS artwork and sample data. They show the design, not a live session. The full OS and installer are outside this release.
 
-![Light desktop with Appearance settings, accent colors and wallpaper choices](docs/images/appearance.svg)
+## From wildflowers to icons
 
-![Dark desktop with Control Center open and a countdown in the notch](docs/images/control-center.svg)
+<p align="center"><a href="docs/images/flowers.webp"><img src="docs/images/flowers.webp" width="49%" alt="Flower studies including goldfields, Douglas iris, lupine and four views of a poppy"></a> <a href="docs/images/icons.webp"><img src="docs/images/icons.webp" width="49%" alt="PoppyOS icons including Files, Calendar, Settings, Notes, Music and Timer"></a></p>
+
+The flowers shape how you use the desktop, too. Choose **Poppy**, **Goldfields**, **Lupine** or **Baby Blue Eyes** in [Appearance](aurora-apps/aurora/defaults.json) to change the accent on selected rows and switches. In Settings you can pair flowers with words, show flowers alone or keep just the labels.
+
+## After sunset
+
+![Dark poppy wallpaper with Control Center open and a timer in the notch](docs/images/control-center.webp)
+
+Control Center puts Wi-Fi, Bluetooth, Do Not Disturb, brightness and sound together. The notch gives a running timer or a change in battery status a place to appear without covering the window you’re working in.
+
+<details>
+<summary><b>More artwork · Lupine, Baby Blue Eyes and the moonlit meadow</b></summary>
+
+<p><img src="docs/images/lupine.webp" width="49%" alt="Purple lupine spires"> <img src="docs/images/blue.webp" width="49%" alt="A close view of baby blue eyes"></p>
+
+![California wildflowers under a full moon](docs/images/moon.webp)
+
+![Bee, California dogface butterfly, hummingbird, ladybug and monarch](docs/images/pollinators.webp)
+
+</details>
 
 ## Explore the desktop
 
