@@ -4,6 +4,14 @@ A desktop for Hyprland on NixOS. The same preferences drive the GTK interface, w
 
 **Source preview** · This snapshot is for reading, testing and adapting individual components. It does not install a complete desktop or operating system.
 
+## Desktop previews
+
+These illustrations use the project's theme colors and control layouts, with original wallpaper and sample data. They are design renders, not screenshots of a running session.
+
+![Light desktop with Appearance settings, accent colors and wallpaper choices](docs/images/appearance.svg)
+
+![Dark desktop with Control Center open and a countdown in the notch](docs/images/control-center.svg)
+
 ## Explore the desktop
 
 | Feature | Where to start |
