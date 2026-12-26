@@ -1,0 +1,183 @@
+{
+  "theme": {
+    "colors": {
+      "base": "1e1e2e",
+      "mantle": "181825",
+      "crust": "11111b",
+      "surface": "313244",
+      "surfaceHigh": "45475a",
+      "text": "cdd6f4",
+      "subtext": "a6adc8",
+      "overlay": "6c7086",
+      "red": "f38ba8",
+      "yellow": "f9e2af",
+      "green": "a6e3a1",
+      "close": "ff5f57",
+      "minimize": "febc2e",
+      "zoom": "28c840"
+    },
+    "font": "Inter",
+    "fontMono": "JetBrains Mono",
+    "fontSize": 13,
+    "iconFont": "Symbols Nerd Font",
+    "radius": 12,
+    "radiusSmall": 7,
+    "space": { "xs": 4, "sm": 8, "md": 12, "lg": 16, "xl": 24 },
+    "edge": 8,
+    "barHeight": 37,
+    "control": 28,
+    "panelWidth": 320,
+    "cursor": { "theme": "macOS", "size": 24 },
+    "motion": {
+      "curve": "cubic-bezier(0.22, 1, 0.36, 1)",
+      "fast": "120ms",
+      "normal": "220ms"
+    }
+  },
+
+  "accents": {
+    "Poppy": "f98219",
+    "Goldfields": "f7bd00",
+    "Paintbrush": "d92f1c",
+    "Shooting Star": "b636a0",
+    "Lupine": "6849b9",
+    "Bluebell": "3742c8",
+    "Baby Blue Eyes": "5f95ee",
+    "Stem": "256145"
+  },
+
+  "settings": {
+    "display": {
+      "scale": 2,
+      "panelVrr": 1,
+      "colorProfile": "srgb",
+      "autoHdr": true,
+      "external": {}
+    },
+    "input": {
+      "keyboardLayout": "us",
+      "naturalScroll": true,
+      "tapToClick": false,
+      "pointerSpeed": 0,
+      "acceleration": "adaptive",
+      "scrollSpeed": 1,
+      "threeFingerSwipe": true,
+      "poppyTrackpad": false,
+      "continuousSwipe": false
+    },
+    "lock": {
+      "enabled": true,
+      "afterMinutes": 5,
+      "beforeSleep": true,
+      "name": null,
+      "style": "classic"
+    },
+    "battery": {
+      "chargeLimitPercent": null
+    },
+    "appearance": {
+      "switchStyle": "drop",
+      "waitStyle": "poppy",
+      "accent": "f98219",
+      "theme": "light",
+      "flowers": true,
+      "signs": "both",
+      "density": "comfortable",
+      "wording": "playful",
+      "recolorApps": true,
+      "folderColor": null,
+      "folderShape": "flower",
+      "chartColors": "meadow",
+      "wallpaper": "poppy",
+      "daylight": true,
+      "blur": true,
+      "shadows": true,
+      "roundedCorners": true,
+      "colors": {
+        "outline": null,
+        "outlineEnd": null,
+        "outlineTurning": false,
+        "outlineWidth": 1,
+        "titleBar": null,
+        "menuBar": null,
+        "dock": null,
+        "panels": null
+      }
+    },
+    "motion": {
+      "enabled": true,
+      "intensity": "lively",
+      "petalRing": true,
+      "messageSpeed": 0.6, "messageStrength": 0.7,
+      "switchSpeed": 0.8, "switchStrength": 1.8,
+      "sliderSpeed": 1.3, "sliderStrength": 0.55,
+      "notchSpeed": 1.0, "notchStrength": 1.0,
+      "launchSpeed": 1.0, "launchStrength": 1.0,
+      "listSpeed": 0.7, "listStrength": 1.4,
+      "waitSpeed": 1.0, "waitStrength": 1.0,
+      "progressSpeed": 1.0, "progressStrength": 0.2,
+      "foldSpeed": 1.6, "foldStrength": 0.6,
+      "ringSpeed": 0.6, "ringStrength": 1.0,
+      "petalSpeed": 1.0, "petalStrength": 1.8,
+      "dockSpeed": 1.0, "dockStrength": 1.0,
+      "inkSpeed": 0.8, "inkStrength": 0.6,
+      "washSpeed": 0.8, "washStrength": 0.5,
+      "wallpaper": false,
+      "speed": "normal"
+    },
+    "windows": {
+      "style": "overlapping",
+      "titleBars": true,
+      "appControls": {},
+      "gaps": "comfortable",
+      "focusFollowsMouse": false
+    },
+    "topBar": {
+      "engine": "poppy",
+      "openOnHover": true,
+      "mediaNotch": true,
+      "showAppName": true,
+      "showDesktopDots": false,
+      "showBatteryPercent": true,
+      "showDate": false,
+      "clock24Hour": false,
+      "showSeconds": false
+    },
+    "dock": {
+      "enabled": true,
+      "autoHide": false,
+      "position": "bottom",
+      "iconSize": 44,
+      "pinned": [
+        "org.gnome.Nautilus",
+        "google-chrome",
+        "foot",
+        "dev.aurora.Settings"
+      ]
+    },
+    "desktopIcons": {
+      "enabled": true,
+      "size": 64,
+      "snapToGrid": true
+    },
+    "controlCenter": {
+      "enabled": true
+    },
+    "launchpad": {
+      "hiddenApps": []
+    },
+    "updates": {
+      "checkDaily": true
+    },
+    "addons": {
+      "airdrop": false,
+      "iphone": false,
+      "airplay": false,
+      "airpods": false,
+      "mouse": false,
+      "passkeys": false,
+      "dictation": false,
+      "screentext": false
+    }
+  }
+}
