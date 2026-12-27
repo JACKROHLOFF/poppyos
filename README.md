@@ -72,4 +72,4 @@ The other test files need PyGObject, Pycairo and GTK 4.
 
 ---
 
-Built on [Aurora NixOS](https://github.com/aurora-silicon/aurora-distributions) and the Apple Silicon work of the [Aurora Silicon team](https://github.com/aurora-silicon/aurora-installer) and [Asahi Linux](https://asahilinux.org/). [NOTICE.md](NOTICE.md) has the upstream notice. PoppyOS is an independent project, and no license has been chosen yet for its original work.
+Built on [Aurora NixOS](https://github.com/aurora-silicon/aurora-distributions) and the Apple Silicon work of the [Aurora Silicon team](https://github.com/aurora-silicon/aurora-installer) and [Asahi Linux](https://asahilinux.org/). [NOTICE.md](NOTICE.md) has the upstream notice. PoppyOS is an independent project.
